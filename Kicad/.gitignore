@@ -41,5 +41,9 @@ fp-info-cache
 
 # Exports
 *.pdf
-*.gbl
+*.glb
 *.stp
+*.step
+*.svg
+
+.history

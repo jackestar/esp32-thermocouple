@@ -12,6 +12,7 @@
 * AD620AN
 * ~~LM35~~
 * [TC33X-2-103E](https://componentsearchengine.com/part-view/TC33X-2-103E/Bourns) (or equivalent footprint)
+* HD44780 compatible display (M220)
 
 ### Proyect Structure
 
@@ -22,4 +23,6 @@ FLAGS:
 
 **Kicad**
 
-> The last version is made for a 1-wire temperature module, the PCB can include LM35/LM335 like the example in [Commit 6ab5541](https://github.com/jackestar/esp32-thermocouple/commit/6ab55410f83fd76fe158129e17a911ef169d20fd) 
+> The last version is made for a 1-wire temperature module, the PCB can include LM35/LM335 like the example in [Commit 6ab5541](https://github.com/jackestar/esp32-thermocouple/commit/6ab55410f83fd76fe158129e17a911ef169d20fd)
+
+[Schematics](https://drive.google.com/file/d/1VI-K4AP-6Zn-riyoL27dazs5YGQ4XYhY/view)
