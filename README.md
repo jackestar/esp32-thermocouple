@@ -1,8 +1,14 @@
 <h3 align="center">ESP32-S2 Based Thermocouple Dirver</h3>
 
 <div align="center">
-<img src="./icon.png" width="96">
+<img alt="icon" src="./icon.png" width="96">
 
+K type Thermocouple Driver with an ESP32S2 and AD620AN
+
+</div>
+<div align="center">
+<img alt="PCB" src="./src/PCB.png" width="250">
+<img alt="Render" src="./src/render.png" width="250">
 </div>
 
 ### Materials
